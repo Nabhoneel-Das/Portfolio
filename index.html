@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nabhoneel Das | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#0b0c10;color:#fff;}
+
+.navbar{position:fixed;width:100%;padding:20px 50px;display:flex;justify-content:space-between;align-items:center;background:rgba(0,0,0,0.6);backdrop-filter:blur(10px);z-index:100;}
+.logo{color:#e50914;font-size:28px;font-weight:600;}
+.nav-links a{color:#ccc;margin-left:20px;text-decoration:none;font-size:14px;}
+.nav-links a:hover{color:#fff;}
+
+.hero{height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(to right,rgba(0,0,0,0.8),rgba(0,0,0,0.3)),url('https://images.unsplash.com/photo-1518770660439-4636190af475') center/cover;}
+.hero h1{font-size:60px;}
+.hero span{color:#e50914;}
+.hero p{margin-top:10px;color:#aaa;}
+.btn{margin-top:20px;padding:12px 25px;border:none;background:#e50914;color:#fff;cursor:pointer;border-radius:5px;transition:0.3s;}
+.btn:hover{background:#ff1f1f;}
+
+.section{padding:80px 50px;}
+.section h2{margin-bottom:20px;}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;}
+
+.card{background:#16181f;padding:20px;border-radius:10px;transition:0.3s;border:1px solid transparent;}
+.card:hover{transform:translateY(-8px);border:1px solid #e50914;}
+
+.about{background:#111;border-left:4px solid #e50914;}
+.about p{margin:8px 0;color:#ccc;}
+
+.footer{text-align:center;padding:20px;background:#000;color:#888;}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo">Nabhoneel</div>
+    <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        </div>
+</div>
+
+<div class="hero">
+    <div>
+        <h1>Hi, I'm <span>Nabhoneel</span></h1>
+        <p>BCA Student | Future Full Stack Developer</p>
+        <button class="btn" onclick="window.open('https://github.com/Nabhoneel-Das','_blank')">GitHub Profile</button>
+    </div>
+</div>
+
+<div id="about" class="section about">
+    <h2>About Me</h2>
+    <p><b>Location:</b> Bangalore, India</p>
+    <p><b>Email:</b> dasincode.me@gmail.com</p>
+    <p>I am a passionate BCA student focused on building real-world web applications. I specialize in frontend + backend and continuously improving through projects.</p>
+</div>
+
+<div id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="grid">
+        <div class="card">C Programming</div>
+        <div class="card">Python</div>
+        <div class="card">Java</div>
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+    </div>
+</div>
+
+<div id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Full Stack Login System ⭐</h3>
+            <p>Secure login & signup system using HTML, CSS, JavaScript and backend authentication. Includes validation, session handling, and user dashboard.</p>
+        </div>
+        <div class="card">
+            <h3>Portfolio Backend API</h3>
+            <p>REST API to manage user data, projects, and contact form submissions. Built for scalability and real-world usage.</p>
+        </div>
+        <div class="card">
+            <h3>E-commerce Website</h3>
+            <p>Shopping platform with product listing, cart, and UI-based checkout experience.</p>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="section">
+    <h2>Education</h2>
+    <div class="grid">
+        <div class="card">BCA - Semester 2</div>
+        <div class="card">NIOS - 10th</div>
+        <div class="card">NIOS - 12th</div>
+    </div>
+</div>
+
+<div class="footer">
+    © 2026 Nabhoneel Das | Portfolio
+</div>
+
+</body>
+</html>
